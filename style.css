@@ -1,0 +1,102 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: cursive;
+}
+
+.title{
+    color: rgb(21, 21, 18);
+    padding: 5px;
+    text-align: center;
+    font-size: 50px;
+    border-radius: 20px;
+    background-color: #f5f5ad;
+}
+
+body{
+    background-color: #f46426;
+}
+
+.container{
+    background-color: hsl(191, 64%, 17%);
+    max-width: 600px;
+    text-align:center;
+    padding: 20px;
+    box-shadow: 10px 10px 20px rgba(0,0,0,0.5);
+    margin: 20px auto;
+    margin-top: 100px;
+    border-radius: 20px;
+}
+
+form{
+    display: flex;
+    justify-content:space-between;
+    margin-top: 30px;
+    align-items: center;
+}
+
+form input[type="text"]
+{
+    padding: 10px;
+    font-size: 18px;
+    border: none;
+    border-radius: 5px;
+    width: 70%;   
+}
+form input[type="text"]:hover{
+    cursor: text;
+}
+
+
+form button[type="submit"]{
+    padding: 10px 20px;
+    border: none;
+    background-color: #6f1212;
+    border-radius: 5px;
+    font-size: 18px;
+color: white;
+transition: all 0.1s ease-in;
+}
+
+form button[type="submit"]:hover{
+    background-color: #c22828;
+    cursor: pointer;
+}
+
+.icon img{
+    width: 100px;
+    height: 100px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.temp{
+    font-size: 40px;
+    font-weight: 1000;
+    margin-top: 20px;
+    color:rgb(128, 196, 123);
+    margin: 20px;
+}
+
+.desc{
+    font-size: 40px;
+    font-weight: 700;
+    color:rgb(152, 184, 106);
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+.details>div{
+    font-size: 18px;
+    margin: 10px;
+    border-radius: 5px;
+    background-color: #f5f5ad;
+    padding: 10px;
+    min-height: 40px;
+    text-align: center;
+    align-items: center;
+    display:inline-block;  
+    flex: 1;
+}
